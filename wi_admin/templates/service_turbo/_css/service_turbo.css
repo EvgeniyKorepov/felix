@@ -1,0 +1,5 @@
+/* ============== таблица стилей модуля "service_turbo" ============== */
+
+/* ============== цветовыделение статуса альтернативного ограничения ============== */
+.fa.limit-not-active {color:#cccccc;padding-right:8px;} /* НЕ активно */
+.fa.limit-active {color:#b0f27a;padding-right:8px;} /* Активно */

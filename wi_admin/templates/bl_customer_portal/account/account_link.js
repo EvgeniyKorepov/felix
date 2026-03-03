@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.customer_portal_account_link=function(){var div=$(this);var wnd=div.closest(".window");var customer_id=wnd.find('[name="customer_id"]').val();wnd.find('[name="customer_portal"]').click(function(){$(this).find("form").submit()})}}(jQuery);

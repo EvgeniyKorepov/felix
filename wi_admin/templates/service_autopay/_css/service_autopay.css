@@ -1,0 +1,8 @@
+
+.autopay-status[status="1"] {
+	border-left: 3px solid #caec8c;
+}
+.autopay-status[status="-1"] {
+	border-left: 3px solid #FF0000;
+}
+.autopay-status[status="-1"] .fa {margin-right: 8px; color:#FF0000;}

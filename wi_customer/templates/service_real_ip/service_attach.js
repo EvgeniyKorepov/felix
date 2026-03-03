@@ -1,0 +1,1 @@
++function($){$('[name="btn_do_service_attach"]').prop("disabled",$('[name="account_params_id"]').length==0)}(jQuery);

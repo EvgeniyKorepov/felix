@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.about_form=function(){var wnd=$(this);wnd.find('[name="btn_close"]').click(function(){wnd.wm("close")})}}(jQuery);

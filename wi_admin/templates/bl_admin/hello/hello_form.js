@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.hello_form=function(){var wnd=$(this);wnd.find('[name="btn_close"]').click(function(){wnd.wm("close")});wnd.find('[name="hello[display]"]').change(function(){var cb=wnd.find('[name="hello[display]"]').prop("checked")?1:0;$.exec({method:"bl_admin.hello.hello_form.set",params:{hello:{display:cb}}})})}}(jQuery);

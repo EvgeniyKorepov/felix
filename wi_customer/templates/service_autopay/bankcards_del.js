@@ -1,0 +1,1 @@
++function($){$('[name="binding_del"]').click(function(){$('[name="fm_bankcards"] [name="method"]').val("binding_del");$('[name="fm_bankcards"]').submit()});$('[name="cancel"]').click(function(){$('[name="fm_bankcards"]').submit()})}(jQuery);

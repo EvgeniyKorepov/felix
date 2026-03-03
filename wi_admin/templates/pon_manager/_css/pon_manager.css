@@ -1,0 +1,112 @@
+
+/* ============== таблица стилей модуля "pon_manager" ============== */
+
+[name="onu_list"] table tbody tr td[onu_info] {
+	padding: 0;
+}
+[name="onu_list"] table tbody tr td[onu_info] a {
+	text-decoration: none;
+	padding:6px;
+	border: 2px solid transparent;
+	display:block;
+/*	transition:0.1s;*/
+}
+[name="onu_list"] table tbody tr td[onu_info] a:hover {
+	border: 2px solid #2e94f0;
+}
+
+a[edit_descr], a[hide_tree], a[show_tree], a[reboot], a[edit_basic_signal_level], a[card_link], a[fiber_link], a[pon_device_url] .fa {
+	color: #ccd6de;
+}
+a[edit_descr], a[edit_basic_signal_level], a[card_link], a[pon_device_url] {
+	display:block;
+	width: 24px;
+	float: right;
+	text-align:right;
+}
+a[hide_tree], a[show_tree] {
+	display:block;
+	position:absolute;
+	top:72px;
+	left:0;
+}
+a[fiber_link] {
+	margin-left: 20px;
+	font-size: 1.7rem;
+	line-height: 1.0rem;
+}
+a[reboot] {
+	padding:0 5px
+}
+a[reboot] .fa, a[edit_config] .fa, a[replace_onu] .fa {
+	margin-right:8px;
+}
+a[reboot]:hover .fa {
+	color:#EB3218;
+}
+a[edit_descr]:hover, a[hide_tree]:hover, a[show_tree]:hover, a[edit_config]:hover, a[edit_basic_signal_level]:hover, a[card_link]:hover, a[fiber_link]:hover, a[pon_device_url]:hover .fa {
+	color: #3a88ce;
+}
+[name="spinner"] {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	top:0;
+	padding-top: 200px;
+	color: #54aa54;
+	background-color: #ffffff80;
+	z-index:999
+}
+[name="onu_info_table"] tr td:first-child {
+	padding-left: 15px;
+}
+[name="history"] tr td, [name="uncfg_onu"] tr td{
+	text-align:center;
+}
+[name="signal_level"] thead tr td {
+	text-align:center;
+}
+[name="signal_level"] tr td {
+	text-align:center;
+	padding:6px;
+}
+[name="signal_level"] tr td:first-child .fa {
+	font-size: 20px;
+}
+[name="mac_table"] tr td {
+	text-align:center;
+}
+[name="history"], [name="signal_level"], [name="mac_table"] {
+	margin-bottom: 0;
+}
+/* ==== tables ====*/
+tr.wide_line {
+	border-top: 2px solid #dddddd;
+}
+
+/* ==== signs ====*/
+
+.signal_level_warning {
+	color:red;
+	float:right;
+	font-size:2.0rem;
+}
+
+/* ============= fancytree ========== */
+
+.pon-device-tree span.fancytree-icon {
+    background-image: url("/templates/pon_manager/_css/icons.gif");
+}
+
+/*.pon-device-config-tree.fancytree-fullscreen-height > .ui-fancytree.fancytree-container {
+	height: calc(100vh - 192px - 200px);
+}*/
+
+
+
+
+
+
+
+

@@ -1,0 +1,53 @@
+
+#channel-info-frame {
+	box-shadow: 0 0.2rem 1rem 0 rgba(0,0,0,0.65), inset 0.1rem 0.1rem 0 0 rgba(255,255,255,0.15);
+	color:#fff;
+	/*background-color:#292929;*/
+	background-color:#161132;
+}
+
+.channels-list {
+	display: -webkit-flex;
+	display: flex;
+	-webkit-flex-direction: row;
+	flex-direction: row;
+	-webkit-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-webkit-align-content: flex-start;
+	align-content: flex-start;
+	width: 100%;
+	/*overflow-y: scroll;
+	-webkit-overflow-scrolling: touch;*/
+	padding: 30px 10px;
+	/*max-height: 800px;*/
+}
+
+.channels-list > div:before {
+	display:block;
+	content: " ";
+	background-image: inherit;
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: contain;
+	width: 6.2rem;
+	min-width: 6.2rem;
+	height: 3.5rem;
+	margin-right: 1rem;
+	float: left;
+	}
+	
+.channels-list > div {
+ 	font-size: 1.5rem;
+ 	line-height: 3.5rem;
+	margin: 1rem;
+	background-repeat: no-repeat;
+	background-position: -10000% center;
+	background-size: contain;
+	height: 3.5rem;
+	width: 100%;
+	min-width: 13rem;
+	max-width: 19rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}

@@ -1,0 +1,1 @@
++function($){$('[name="btn_do_tariff_change"]').click(function(){$('[name="fm_tariff_change"] [name="method"]').val("do_change");$('[name="fm_tariff_change"]').submit()});$('[name="btn_cancel"]').click(function(){$('[name="fm_tariff_change"] [name="method"]').val("cancel");$('[name="fm_tariff_change"]').submit()})}(jQuery);

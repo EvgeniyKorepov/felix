@@ -1,0 +1,1 @@
++function($){$(".ui-link [action_id]").each(function(){$(this).click(function(){$('[name="fm_main"] [name="action_id"]').val($(this).attr("action_id"));$('[name="fm_main"]').submit()})});$('[name="btn_tariff_change"]').click(function(){$('[name="fm_tariff_info"] [name="action_id"]').val($(this).attr("action_id"));$('[name="fm_tariff_info"]').submit()})}(jQuery);

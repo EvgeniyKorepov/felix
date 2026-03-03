@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.service_24htv_attach_form=function(){var div=$(this);var wnd=div.closest(".window");var fm=wnd.find('[name="fm_account_service_attach"]');var el=wnd.find('input[name="options[phone]"]');var format=el.attr("format");if(format!="")el.mask(format);else el.unmask()}}(jQuery);

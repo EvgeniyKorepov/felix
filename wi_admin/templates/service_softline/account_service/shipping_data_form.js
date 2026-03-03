@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.service_softline_shipping_data_form=function(){var wnd=$(this);wnd.find('[name="btn_close"]').click(function(){wnd.wm("close",false)});wnd.find('[name="shipping_data_tablist"] [data-toggle="tab"]:eq(0)').tab("show")}}(jQuery);

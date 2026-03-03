@@ -1,0 +1,1 @@
++function($){var el=$('input[name="phone"]');var format=el.attr("format");if(format!="")el.mask(format);else el.unmask();el.focus()}(jQuery);

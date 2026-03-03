@@ -1,0 +1,60 @@
+
+/* ============== таблица стилей модуля "bl_admin" ============== */
+
+#window_caption_list {
+	position: fixed;
+	width: 100%;
+	margin-top: 39px;
+	z-index: 201;
+	box-shadow: 0 6px 3px rgba(255, 255, 255, 1);
+	height: 29px;
+}
+
+#window_container {
+	margin-top: 70px;
+}
+
+/* ============== цветовыделение статуса доступа в административный интерфейс ============== */
+select.admin-active-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+select.admin-active-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+
+/* ============== цветовыделение статуса конфигурации ============== */
+.fa.config-0 {color:#cccccc;padding-right:8px;} /* Резервная конфигурация */
+.fa.config-1 {color:#b0f27a;padding-right:8px;} /* Действующая конфигурация */
+
+/* ============== информация о лицензии ============== */
+.module_license_limit {
+	margin: 5px 10px;
+	font-style: italic;
+}
+/*
+a[info_link] .fa {
+	color: #38a8ff;
+	font-size: 1.5rem;
+}
+a[info_link]:hover .fa {
+	color: #3a88ce;
+}
+*/
+table.table-license-limits tr td {
+	border-bottom: 0;
+	border-top: 0;
+}
+table.table-license-limits tr.first_row td {
+	border-top: 1px solid #dddddd;
+}
+/* ============== цветовыделение ограничения лицензии ============== */
+.fa.fa-limit-state[state="0"]					{color:#acf075;padding-right:8px;} /* OK */
+.fa.fa-limit-state[state="1"]					{color:#FEDD7D;padding-right:8px;} /* менее 10% осталось */
+.fa.fa-limit-state[state="2"]					{color:#FF7770;padding-right:8px;} /* 0 */
+.fa.fa-limit-state[state="-1"]					{color:#CECECE;padding-right:8px;} /* Неизвестно */
+
+

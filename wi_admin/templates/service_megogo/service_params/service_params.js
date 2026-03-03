@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.service_megogo_service_params=function(){var div=$(this);var wnd=div.closest(".window")}}(jQuery);

@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.service_drweb_account_service=function(){var div=$(this);var wnd=div.closest(".window");$(this).find('[name="account_service_tablist"] [data-toggle="tab"]:eq(0)').tab("show")}}(jQuery);

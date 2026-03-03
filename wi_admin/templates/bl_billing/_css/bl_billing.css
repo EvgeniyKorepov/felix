@@ -1,0 +1,207 @@
+
+/* ============== таблица стилей модуля "bl_billing" ============== */
+
+/* ============== цветовыделение статуса блокировки учетной записи ============== */
+.fa.account-block-0 {color:#acf075;padding-right:8px;} /* Активна */
+.fa.account-block-1 {color:#fe8f7d;padding-right:8px;} /* Финансовая блокировка */
+.fa.account-block-2 {color:#E8BAFC;padding-right:8px;} /* Добровольная блокировка */
+.fa.account-block-3 {color:#ff0000;padding-right:8px;} /* Административная блокировка */
+.fa.account-block-4 {color:#cccccc;padding-right:8px;} /* Не активирована */
+.fa.account-block-9 {color:#777777;padding-right:8px;} /* Учетная запись отключена */
+
+/* ============== цветовыделение названия операции над услугой (история операций) ============== */
+.account-service-operation-0 {padding: 8px 30px;text-align: center;background-color: #aedeff;} /* Отключение */
+.account-service-operation-1 {padding: 8px 30px;text-align: center;background-color: #caf698;} /* Подключение */
+.account-service-operation-2 {padding: 8px 30px;text-align: center;background-color: #edf7fe;} /* Блокировка */
+.account-service-operation-3 {padding: 8px 30px;text-align: center;background-color: #ebfbd9;} /* Снятие блокировки */
+
+/* ============== цветовыделение статуса пакетной обработки документов ============== */
+.invoice-batch-status-0 {color:#c8e2f5;padding-right:8px;} /* Запланирована */
+.invoice-batch-status-1 {color:#ffdd69;padding-right:8px;} /* Выполняется */
+.invoice-batch-status-2 {color:#b0f27a;padding-right:8px;} /* Выполнена */
+.invoice-batch-status--1 {color:#ff0000;padding-right:8px;} /* Ошибка */
+
+
+select.account-block-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+select.account-block-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #fb7863 !important;
+	border:1px solid #fb7863 !important;
+}
+select.account-block-2 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #D36CFF  !important;
+	border:1px solid #D36CFF  !important;
+}
+select.account-block-3 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #ff0000 !important;
+	border:1px solid #ff0000 !important;
+}
+select.account-block-4 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+select.account-block-9 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #777777 !important;
+	border: 1px solid #777777 !important;
+}
+
+/* ============== цветовыделение статуса договора ============== */
+.fa.contract-status-0 {color:#cccccc;padding-right:8px;} /* Не заключен */
+.fa.contract-status-1 {color:#acf075;padding-right:8px;} /* Действует */
+.fa.contract-status-2 {color:#777777;padding-right:8px;} /* Договор расторгнут */
+
+
+select.contract-status-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+select.contract-status-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+select.contract-status-2 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #777777 !important;
+	border: 1px solid #777777 !important;
+}
+
+/* ============== цветовыделение статуса документа ============== */
+.fa.customer_document-status-0 {color:#acf075;padding-right:8px;} /* Актуален */
+.fa.customer_document-status-1 {color:#cccccc;padding-right:8px;} /* Устарел */
+.fa.customer_document-status-2 {color:#ffdd69;padding-right:8px;} /* Требует проверки */
+.fa.customer_document-status-3 {color:#fe8f7d;padding-right:8px;} /* Неполные данные */
+.fa.customer_document-status-4 {color:#ff0000;padding-right:8px;} /* Неверные данные */
+
+/* ============== цветовыделение статуса автоматической проверки документа ============== */
+.fa[customer_document-autocheck-status="0"] {color:#cccccc;padding-right:8px;} /* Не проверялся */
+.fa[customer_document-autocheck-status="1"] {color:#acf075;padding-right:8px;} /* Действителен */
+.fa[customer_document-autocheck-status="2"] {color:#fe8f7d;padding-right:8px;} /* Недействителен */
+.fa[customer_document-autocheck-status="3"] {color:#ff0000;padding-right:8px;} /* Не найден */
+
+
+select.customer_document-status-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+select.customer_document-status-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+select.customer_document-status-2 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #FFD547 !important;
+	border: 1px solid #FFD547 !important;
+}
+select.customer_document-status-3 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #fb7863 !important;
+	border: 1px solid #fb7863 !important;
+}
+select.customer_document-status-4 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #ff0000 !important;
+	border: 1px solid #ff0000 !important;
+}
+
+
+/* ============== стили для "customer_edit_form" ============== */
+.customer_edit_form {}
+/* ============== стили для "invoice_table_view" ============== */
+.invoice-info-link {
+	white-space:normal;
+	cursor: pointer;
+}
+.invoice-info-link:hover {
+	text-decoration: underline;
+}
+.invoice-print-link {
+	margin-left:8px;
+	margin-right: 8px;
+	float:right
+}
+/* ============== стили для "payment_table_view" ============== */
+.payment-extra-info {
+	display: none;
+	margin: 10px 0;
+}
+.payment-extra-info div {
+	padding-left: 15px;
+}
+.payment-extra-info span {
+	color: #888;
+	padding-right: 8px;
+	display:block;
+	margin-left:-10px;
+	margin-top:3px;
+}
+.payment-extra-info-link {
+	white-space:normal;
+	cursor: pointer;
+}
+.payment-extra-info-link:hover > div > span{
+	text-decoration: underline;
+}
+.payment-extra-info-link i {
+	margin-left: 10px;
+}
+.payment-extra-info-link .fa.fa-angle-up {
+	display: none;
+}
+.payment-extra-info-link.pay_in:hover {
+	text-decoration: underline;
+}
+
+/* ============== стили для "basic_conract_edit_page" ============== */
+tbody[name="num_format_container"] tr[default] td:first-child {
+	font-weight: bold;
+}
+
+/* ============== стили для списка абонентов ============== */
+
+
+.table > tbody > tr > td.td-customer-link {
+/*	padding: 1px 0 0 1px;*/
+	padding: 0;
+    position: relative;
+    height: 100%;
+}
+.table > tbody > tr > td.td-customer-link a {
+/*	position:absolute;*/
+	height:100%;
+	width:100%;
+	text-decoration: none;
+	padding:6px;
+	border: 2px solid transparent;
+	display:block;
+}
+.table > tbody > tr > td.td-customer-link:hover a {
+	border: 2px solid #2e94f0;
+}
+.table > tbody > tr > td.td-customer-link.selected a {
+	border: 2px solid #b1cce3;
+}
+
+
+.negative-balance {
+	color: #ff0000;
+}
+
+/* ============== стили для списка документов абонентов ============== */
+
+a.edit_customer_document_link {
+	float: right;
+}
+
+

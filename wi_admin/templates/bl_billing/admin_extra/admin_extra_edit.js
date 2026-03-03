@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.bl_billing_admin_extra_edit=function(){var fm=$(this);fm.find('[name="admin_extra[customer_group_limit]"][type="checkbox"]').click(function(){fm.find('[name="customer_group_table"]').css("display",$(this).prop("checked")?"none":"")})}}(jQuery);

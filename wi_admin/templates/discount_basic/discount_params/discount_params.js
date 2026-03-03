@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.discount_basic_discount_params=function(){}}(jQuery);

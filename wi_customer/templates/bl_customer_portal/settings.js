@@ -1,0 +1,1 @@
++function($){$(".tile-container [action_id]").each(function(){$(this).click(function(){$('[name="fm_extra_menu"] [name="action_id"]').val($(this).attr("action_id"));$('[name="fm_extra_menu"]').submit()})})}(jQuery);

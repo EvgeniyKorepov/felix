@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.db_mysql_module_edit_page=function(){var div=$(this);var wnd=div.closest(".window");var fm=wnd.find('[name="fm_config_edit"]');fm.bind("before_save",function(){var module_confg_data=fm.find("[module_config_data]");var mc=module_confg_data.data("module_config");$.extend(mc,fm.serializeObject()["module_config"])})}}(jQuery);

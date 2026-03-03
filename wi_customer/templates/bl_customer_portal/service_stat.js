@@ -1,0 +1,1 @@
++function($){$('[name="fm_service_stat"] .nav-item').click(function(){$('[name="fm_service_stat"] [name="service_class_id"]').val($(".nav-link",this).attr("service_class_id"));$('[name="fm_service_stat"]').submit()})}(jQuery);

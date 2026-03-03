@@ -1,0 +1,6 @@
+/* ============== таблица стилей модуля "sorm" ============== */
+
+/* ============== цветовыделение статуса выгрузки ============== */
+.fa.fa-upload-status[status="1"]					{color:#acf075;padding-right:8px;} /* OK */
+.fa.fa-upload-status[status="0"]					{color:#E0E0E0;padding-right:8px;} /* Выполняется */
+.fa.fa-upload-status[status="-1"]					{color:#FF0000;padding-right:8px;} /* Ошибка */

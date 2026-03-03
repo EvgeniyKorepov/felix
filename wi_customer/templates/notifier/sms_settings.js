@@ -1,0 +1,1 @@
++function($){$('[name="btn_submit"]').click(function(){$('[name="fm_settings"] [name="method"]').val("apply");$('[name="fm_settings"]').submit()});var input=$('[name="sms_phone_number"]');var num_format=input.attr("format");if(num_format!="")input.mask(num_format)}(jQuery);

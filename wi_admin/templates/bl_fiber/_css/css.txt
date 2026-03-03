@@ -1,0 +1,100 @@
+
+.node_box_page > svg g.bind rect.module {
+    /*fill: #ffffff;
+    stroke: #7F7F7F;
+    stroke-width: 2px;*/
+	fill: #7F7F7F;
+}
+.node_box_page > svg g.bind rect.fiber {
+    /*fill: #ffffff;
+    stroke: #BCFF4B;
+    stroke-width: 1px;*/
+	cursor: default;
+	stroke-width: 0;
+}
+.node_box_page > svg g.bind rect.fiber:hover {
+	fill: #A7D4FF;
+    /*stroke: #FF4B82;
+    stroke-width: 5px;*/
+}
+.node_box_page > svg g.bind text.fiber {
+	cursor: default;
+	pointer-events: none;
+	dominant-baseline: middle;
+	text-anchor: middle;
+}
+.node_box_page > svg g.bind line.fiber {
+    stroke: #7F7F7F;
+    stroke-width: 1px;
+}
+.node_box_page > svg g.bind text.end_node {
+	cursor: pointer;
+	fill: #006dcf;
+	font-size: 18px;
+}
+.node_box_page > svg g.bind text.end_node:hover {
+	text-decoration: underline;
+}
+.node_box_page > svg g.bind path.mark {
+	fill: #7F7F7F;
+}
+
+.node_box_page > svg g.element rect.element {
+    fill: #ffffff;
+    stroke: #7F7F7F;
+    stroke-width: 2px;
+	cursor: default;
+}
+.node_box_page > svg g.element line.pin {
+    stroke: #7F7F7F;
+    stroke-width: 2px;
+	pointer-events: none;
+}
+.node_box_page > svg g.element line.pin-bg {
+	stroke: transparent;
+    stroke-width: 10px;
+}
+.node_box_page > .toolbox {
+	position: absolute;
+	top: 10px;
+	width: 100%;
+	text-align: center;
+	height: 25px;
+}
+
+/* toolbox */
+.node_box_page[mode="10"] [name="btn_new_link"], .node_box_page[mode="11"] [name="btn_new_link"] {
+	background-color: #d8f9b7;
+}
+.node_box_page[mode="2000"] [name="btn_delete"] {
+	background-color: #F9B7B7;
+}
+.node_box_page > svg g.link path.link {
+    /*stroke: #43A1B4;*/
+    fill: none;
+    stroke-width: 4px;
+	pointer-events: none;
+}
+.node_box_page > svg g.link path.link-bg {
+    stroke: #9c9c9c;
+    fill: none;
+    stroke-width: 6px;	
+}
+.node_box_page > svg g.element text.element {
+	pointer-events: none;
+}
+
+.node_box_page[mode="2000"] > svg g.link path.link-bg:hover {
+    stroke: #000000;
+    stroke-width: 10px;
+}
+
+.node_box_page[mode="2000"] > svg g.element rect.element:hover {
+    stroke: #E34545;
+    stroke-width: 4px;
+}
+.node_box_page[mode="10"] svg g.element line.pin-bg:hover, .node_box_page[mode="11"] svg g.element line.pin-bg:hover {
+	stroke: #6FD0FF;
+	stroke-width: 10px;
+}
+

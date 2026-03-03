@@ -1,0 +1,38 @@
+/* ============== таблица стилей модуля "cat_connection" ============== */
+
+/* ============== цветовыделение статуса подключения ============== */
+.fa.connection-status-0 {color:#cccccc;padding-right:8px;} /* Планируется */
+.fa.connection-status-1 {color:#b0f27a;padding-right:8px;} /* Активно */
+.fa.connection-status-2 {color:#fb7863;padding-right:8px;} /* Заблокировано */
+.fa.connection-status-3 {color:#ff0000;padding-right:8px;} /* На отключение */
+.fa.connection-status-4 {color:#777777;padding-right:8px;} /* Отключено */
+
+select.connection-status-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+
+select.connection-status-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+
+select.connection-status-2 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #fb7863 !important;
+	border:1px solid #fb7863 !important;
+}
+
+select.connection-status-3 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #ff0000 !important;
+	border:1px solid #ff0000 !important;
+}
+
+select.connection-status-4 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #777777 !important;
+	border:1px solid #777777 !important;
+}

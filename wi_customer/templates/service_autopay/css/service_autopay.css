@@ -1,0 +1,63 @@
+/**/
+
+.service_autopay .input_comment {
+	color: #777;
+	padding-top: 5px;
+}
+
+.service_autopay .autopay_table {
+	border: 1px solid #d9d9d9;
+	padding: 20px;
+	margin: 0 0 20px 0;
+}
+.service_autopay .autopay_table:last-child {
+	margin: 0 0 0 0;
+}
+.service_autopay .autopay_table h5 {
+	color: #777;
+}
+.service_autopay .autopay_table h4 {
+	color: #333;
+	font-size: 19px;
+}
+.service_autopay .autopay_table h3{
+	padding-top: 10px;
+}
+.service_autopay .autopay_table .top_line {
+	padding-bottom: 20px;
+}
+.service_autopay .cards-pay {
+	background: url('/templates/service_autopay/css/cards-pay.svg');
+	width: 400px;
+	height: 50px;
+	background-size: contain;
+	float: left;
+	background-repeat: no-repeat;
+}
+
+.fade-in-icon {
+	animation: fadeIn 4s;
+	color:#4aa0ff;
+}
+
+@media (max-width: 47.9rem) {
+	.service_autopay .autopay_table > div {
+		padding-bottom: 15px;
+	}
+	.service_autopay .cards-pay {
+		margin-top:15px;
+	}
+
+}
+
+@media (max-width: 991px) {
+	.service_autopay .autopay_table .last_col {
+		margin-top:15px;
+	}
+	
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

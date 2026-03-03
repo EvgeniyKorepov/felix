@@ -1,0 +1,1 @@
++function($){$('[name="btn_submit"]').click(function(){$('[name="fm_settings"] [name="method"]').val("do_setup");$('[name="fm_settings"]').submit()});$("a.refresh_auth_status").click(function(){$('[name="fm_settings"] [name="method"]').val("");$('[name="fm_settings"]').submit()})}(jQuery);

@@ -1,0 +1,42 @@
+<form name="fm_material_group" class="form-horizontal">
+	<input name="material_group[id]" type="hidden" value="{$material_group.id}" />
+
+	<div class="catalog-page-header">
+		{if $material_group.id}
+			Группа &laquo;<span name="label_material_group_name">{$material_group.name|escape}</span>&raquo;
+		{else}
+			Добавление новой группы типов расходных материалов
+		{/if}
+	</div>
+	<div class="form-group">
+		<label class="col-xs-4 control-label">Название</label>
+		<div class="col-xs-8">
+			<input name="material_group[name]" type="text" class="form-control" value="{$material_group.name|escape}">
+		</div>
+	</div>
+	<div class="form-group">
+		<label class="col-xs-4 control-label">Комментарий</label>
+		<div class="col-xs-8">
+			<textarea name="material_group[comment]" type="text" class="form-control">{$material_group.comment|escape}</textarea>
+		</div>
+	</div>
+
+	<hr />
+	
+	<div class="form-group">
+		<div class="col-xs-offset-4 col-xs-8">
+			{if $material_group.id}
+			<input name="btn_save" type="button" class="btn btn-save" value="Сохранить" />
+			{else}
+			<input name="btn_save" type="button" class="btn btn-create" value="Добавить" />
+			{/if}
+
+
+			<a name="btn_delete" class="btn-delete {if !$material_group.id}disabled{/if}"
+				confirm="Вы действительно хотите удалить данную группу типов расходных материалов ?" >
+			<i class="fa fa-remove"></i>Удалить 
+			</a>
+		</div>
+	</div>
+
+</form>

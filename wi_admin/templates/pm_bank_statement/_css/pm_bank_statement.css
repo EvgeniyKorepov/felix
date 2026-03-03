@@ -1,0 +1,33 @@
+/* ============== таблица стилей модуля "pm_bank_statement" ============== */
+
+table.table-bank_statement {}
+table.table-bank_statement input[type="checkbox"] {
+	cursor: pointer;
+}
+table.table-bank_statement input[type="radio"] {
+	margin-right: 8px;
+}
+table.table-bank_statement label {
+	cursor: pointer;
+}
+table.table-bank_statement a[card_link] .fa {
+    color: #ccd6de;
+}
+table.table-bank_statement a[card_link] {
+    display:block;
+    width: 24px;
+    float: left;
+    text-align:left;
+}
+table.table-bank_statement a[card_link]:hover .fa {
+    color: #3a88ce;
+}
+/* ============== цветовыделение статуса сопоставления платежей в выписке ============== */
+.fa.fa-payment-state[state="1"]				{color:#acf075;padding-right:8px;} /* OK */
+.fa.fa-payment-state[state="0"]				{color:#8DDCFF;padding-right:8px;} /* Пропуск */
+.fa.fa-payment-state[state="-1"]			{color:#FEDD7D;padding-right:8px;} /* Выбор ЛС */
+.fa.fa-payment-state[state="-2"]			{color:#FF0000;padding-right:8px;} /* Нет соответствия */
+.fa.fa-payment-state[state="-3"]			{color:#E0E0E0;padding-right:8px;} /* Дубликат */
+
+
+

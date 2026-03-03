@@ -1,0 +1,306 @@
+
+@NODE_CABLE_BOX: 	101; // кабельная муфта
+@NODE_MOUNT:	 	102; // узел (точка монтажа оборудования)
+@NODE_PONBOX:	 	103; // PON-бокс
+@NODE_CABLE_MARGIN:	201; // запас кабеля (кольцо)
+
+@NODE_SUPPORT_301:	301; // Опора ЛЭП
+@NODE_SUPPORT_302:	302; // Опора высоковольтной ЛЭП
+@NODE_SUPPORT_303:	303; // Опора освещения
+@NODE_SUPPORT_351:	351; // Технический колодец
+@NODE_SUPPORT_361:	361; // Вход в грунт
+
+@NODE_CUSTOMER:		401; // конечная точка линии связи (абонент)	
+@NODE_BUILDING:		402; // конечная точка линии связи (многоквартирный дом)
+
+/* маркер узла схемы сети */
+.leaflet-node-marker {
+	display: table-cell;
+	text-align: center;
+	vertical-align: middle;
+	border-width: 3px;
+	border-radius: 50%;
+	border-style: solid;
+	font-size: 14px;
+	font-weight: bold;
+	color: black;
+	
+	.node_num, .node_name, .node_text { /* рамка(белое свечение) вокруг названия узла */
+		position: absolute;
+		left: 0;
+		text-shadow: 0 0 2px #fff, 0 0 4px #fff, 0 0 6px #fff, 0 0 8px #fff, 0 0 10px #fff;
+		white-space: nowrap;
+	}
+}
+
+.leaflet-marker-icon {
+	&.node_type_@{NODE_CABLE_BOX} .leaflet-node-marker {
+		background-color: transparent !important;
+		border-color: transparent;
+
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><circle cx='12' cy='12' r='10' stroke='%233388FF' fill='white' stroke-width='4px'/></svg>");
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	&.node_type_@{NODE_PONBOX} .leaflet-node-marker {
+		background-color: white !important;
+		border-color: transparent;
+
+//		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><path d='M3 20 L 12 5 L 21 20 z ' stroke='%233388FF' fill='white' stroke-width='3px'/></svg>");
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><path d='M3 19 L 12 3 L 21 19 z ' stroke='%233388FF' fill='white' stroke-width='3px'/></svg>");
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	&.node_type_@{NODE_MOUNT} .leaflet-node-marker {
+		background-color: transparent !important;
+		border-color: transparent;
+		border-radius: 0;
+
+		/*background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><path d='M3 20 L 12 5 L 21 20 z ' stroke='%233388FF' fill='white' stroke-width='3px'/></svg>");*/
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect x='2' y='2' width='20' height='20' stroke='%233388FF' fill='white' stroke-width='4px'/></svg>");
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+		/*color: #B1EBA6*/
+		&[state_id="1"] {
+			background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect x='2' y='2' width='20' height='20' stroke='%2320bc64' fill='%23B1EBA6' stroke-width='4px'/></svg>");
+		}
+		&[state_id="0"] {
+			background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect x='2' y='2' width='20' height='20' stroke='%23bbbbbb' fill='%23eeeeee' stroke-width='4px'/></svg>");
+		}
+		&[state_id="-1"] {
+			background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect x='2' y='2' width='20' height='20' stroke='%23bbbb00' fill='%23ffff00' stroke-width='4px'/></svg>");
+		}
+		&[state_id="-2"] {
+			background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect x='2' y='2' width='20' height='20' stroke='%23bb0000' fill='%23ff0000' stroke-width='4px'/></svg>");
+		}
+	}
+	&.node_type_@{NODE_CABLE_MARGIN} .leaflet-node-marker {
+		background-color: white !important;
+		border-color: transparent;
+		
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><path d='M 12.00,12.00 Q 12.23,12.00 12.36,12.21 Q 12.50,12.43 12.42,12.72 Q 12.32,13.05 12.00,13.25 Q 11.64,13.48 11.17,13.44 Q 10.64,13.40 10.20,13.04 Q 9.70,12.64 9.50,12.00 Q 9.28,11.30 9.47,10.54 Q 9.69,9.72 10.33,9.11 Q 11.03,8.46 12.00,8.25 Q 13.04,8.03 14.08,8.39 Q 15.19,8.78 15.97,9.71 Q 16.79,10.69 17.00,12.00 Q 17.22,13.38 16.69,14.71 Q 16.14,16.11 14.92,17.05 Q 13.64,18.04 12.00,18.25 Q 10.29,18.47 8.67,17.77 Q 6.98,17.05 5.87,15.54 Q 4.71,13.97 4.50,12.00 Q 4.28,9.95 5.14,8.04 Q 6.04,6.06 7.83,4.78 Q 9.69,3.46 12.00,3.25 Q 14.38,3.03 16.58,4.06 Q 18.85,5.12 20.30,7.21 Q 21.79,9.36 22.00,12.00 Q 22.22,14.72 21.02,17.21' fill='none' stroke='%233388FF' stroke-width='3px'/></svg>");
+			
+				
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	&.node_type_@{NODE_SUPPORT_301} .leaflet-node-marker {
+		background-color: #3388FF !important;
+		border-color: #646464;
+	}
+	&.node_type_@{NODE_SUPPORT_302} .leaflet-node-marker {
+		background-color: #FF3333 !important;
+		border-color: #646464;
+	}
+	&.node_type_@{NODE_SUPPORT_303} .leaflet-node-marker {
+		background-color: #C633FF !important;
+		border-color: #646464;
+	}
+	&.node_type_@{NODE_SUPPORT_351} .leaflet-node-marker {
+		background-color: transparent !important;
+		border-color: transparent;
+
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><circle cx='12' cy='12' r='10' stroke='%23646464' fill='white' stroke-width='3px'/><circle cx='12' cy='12' r='6' stroke='%23646464' fill='white' stroke-width='3px'/></svg>");
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	&.node_type_@{NODE_SUPPORT_361} .leaflet-node-marker {
+		background-color: transparent !important;
+		border-color: transparent;
+
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><circle cx='12' cy='12' r='10' stroke='%23646464' fill='white' stroke-width='3px'/><circle cx='12' cy='12' r='6' stroke='%233388FF' fill='white' stroke-width='3px'/></svg>");
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	.customer_background_image(@color) {
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><path d='M3 10v11h6v-7h6v7h6v-11L12,3z' fill='%23@{color}'/></svg>");
+	}
+	&.node_type_@{NODE_CUSTOMER} .leaflet-node-marker {
+		background-color: white !important;
+		border-color: transparent;
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+		.customer_background_image('646464');
+		&.linked {
+			.customer_background_image('3388FF');
+			&[state_id="1"] {
+				.customer_background_image('7de451');
+			}
+			&[state_id="0"] {
+				.customer_background_image('bbbbbb');
+			}
+			&[state_id="-1"] {
+				.customer_background_image('f65353');
+			}
+		}
+	}
+	&.node_type_@{NODE_BUILDING} .leaflet-node-marker {
+		background-color: white !important;
+		border-color: transparent;
+
+		background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M128 148v-40c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v40c0 6.6-5.4 12-12 12h-40c-6.6 0-12-5.4-12-12zm140 12h40c6.6 0 12-5.4 12-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12zm-128 96h40c6.6 0 12-5.4 12-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12zm128 0h40c6.6 0 12-5.4 12-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12zm-76 84v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm76 12h40c6.6 0 12-5.4 12-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12zm180 124v36H0v-36c0-6.6 5.4-12 12-12h19.5V24c0-13.3 10.7-24 24-24h337c13.3 0 24 10.7 24 24v440H436c6.6 0 12 5.4 12 12zM79.5 463H192v-67c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v67h112.5V49L80 48l-.5 415z' fill='%233388FF'/></svg>");
+		background-position: center;
+		/*background-size: cover;*/
+		background-repeat: no-repeat;
+	}
+}
+
+.leaflet-marker-icon .leaflet-node-marker:hover, .leaflet-marker-icon.hovered .leaflet-node-marker {
+		border-color: yellow;
+}
+/*
+@keyframes blink {
+  0% {
+    border-color: #79DBFF;
+  }
+  50% {
+    border-color: #00B9FC;
+  }
+  100% {
+    border-color: #049BD1;
+  }
+}
+.leaflet-marker-icon.hovered .leaflet-node-marker {
+  animation: blink 1s step-start 0s infinite;
+}
+*/
+
+//
+//	Изменение отображения узлов схемы сети в зависимости от масштаба карты
+//
+.zoom-loop(@zoom) when (@zoom > 0) {
+	#fiber_map {
+		&[map_zoom="@{zoom}"] {/*
+			.f_zoom(@zoom) when (@zoom >= 20) {
+				@w: 22; // ширина
+				@h: 22; // высота
+				@f: 18; // размер шрифта верхней написи
+				@fb: 15; // размер шрифта нижней написи
+				@t: 22; // смещение верхней написи
+				@b: 38; // смещение нижней написи
+			}
+			.f_zoom(@zoom) when (@zoom = 19) {
+				@w: 18; // ширина
+				@h: 18; // высота
+				@f: 15; // размер шрифта верхней написи
+				@fb: 14; // размер шрифта нижней написи
+				@t: 17; // смещение верхней написи
+				@b: 32; // смещение нижней написи
+			}*/
+			.f_zoom(@zoom) when (@zoom >= 18) {
+				@w: 14; // ширина
+				@h: 14; // высота
+				@f: 14; // размер шрифта верхней написи
+				@fb: 13; // размер шрифта нижней написи
+				@t: 17; // смещение верхней написи
+				@b: 24; // смещение нижней написи
+				@bw: 3; // ширина рамки
+				@sw: 5; // ширина линий ВОЛС
+			}
+			.f_zoom(@zoom) when (@zoom = 17) {
+				@w: 10;
+				@h: 10;
+				@f: 12;
+				@fb: 11;
+				@t: 14;
+				@b: 18;
+				@bw: 2;
+				@sw: 3;
+			}
+			.f_zoom(@zoom) when (default()) {
+				@w: 6;
+				@h: 6;
+				@f: 0;
+				@fb: 0;
+				@t: 0;
+				@b: 0;
+				@bw: 1;
+				@sw: 2;
+			}
+			.f_node_num(@t) when (@t > 0) {
+				top: @t*(-1px);
+			}
+			.f_node_num(@t) when (@t = 0) {
+				display: none;
+			}
+			.f_node_name(@t) when (@t > 0) {
+				top: @t*(-1px);
+			}
+			.f_node_name(@t) when (@t = 0) {
+				display: none;
+			}
+			.f_node_text(@b, @fb) when (@b > 0) {
+				top: @b*(1px);
+				font-size: @fb*(1px);
+			}
+			.f_node_text(@b, @fb) when (@b = 0) {
+				display: none;
+			}
+			//
+			.f_zoom(@zoom);
+			//
+			/*path.leaflet-interactive {
+				stroke-width: @sw*(1px);
+			}*/
+			//
+			.leaflet-marker-icon {
+				width: @w*(2px);
+				height: @h*(2px);
+				margin-left: @w*(-1px);
+				margin-top: @h*(-1px);
+				&.node_type_@{NODE_SUPPORT_301},&.node_type_@{NODE_SUPPORT_302},&.node_type_@{NODE_SUPPORT_303} {
+					width: @w*(1px);
+					height: @h*(1px);
+					margin-left: @w/(-2px);
+					margin-top: @h/(-2px);
+					.leaflet-node-marker {
+						width: @w*(1px);
+						height: @h*(1px);
+						border-width: @bw*(1px);
+						.node_num {
+							.f_node_num(@t/2);
+						}
+						.node_name {
+							.f_node_name(@t/2);
+						}
+						.node_text {
+							.f_node_text(@b/2+2, @fb);
+						}
+					}
+				}
+				.leaflet-node-marker {
+					font-size: @f*(1px);
+					width: @w*(2px);
+					height: @h*(2px);
+					border-width: @bw*(1px);
+					.node_num {	
+						.f_node_num(@t);
+					}
+					.node_name {	
+						.f_node_name(@t);
+					}
+					.node_text {
+						.f_node_text(@b, @fb);
+					}
+				}
+			}
+			//
+		}
+	}
+	.zoom-loop(@zoom - 1);
+}
+.zoom-loop(20);
+
+
+/* 
+	ПС: корректная печать фона 
+	(https://stackoverflow.com/questions/33410724/bootstrap-print-css-removes-background-color) 
+*/
+

@@ -1,0 +1,20 @@
+/* ============== таблица стилей модуля "cat_address" ============== */
+
+select.building-connected-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+
+select.building-connected-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+
+.fa.building-connected-0 {color:#cccccc;padding-right:8px;} /* Планируется */
+.fa.building-connected-1 {color:#b0f27a;padding-right:8px;} /* Активно */
+
+.select-link {
+	margin-left: 8px;
+}

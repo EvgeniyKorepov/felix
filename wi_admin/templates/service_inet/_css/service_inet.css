@@ -1,0 +1,18 @@
+
+/* ============== таблица стилей модуля "service_inet" ============== */
+
+.inet_session_close {
+	margin-top: 4px;
+	color: #ccc;
+}
+.inet_session_close:hover {
+	color: #f00;
+	cursor: pointer;
+}
+.inet_session_close.disabled:hover {
+	color: #ccc;
+	cursor: default;
+}
+tr.closed_inet_session {
+	color: #ccc;
+}

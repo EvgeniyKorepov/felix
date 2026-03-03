@@ -1,0 +1,16 @@
+/* ============== таблица стилей модуля "notifier" ============== */
+
+/* ============== цветовыделение статуса отправки сообщения ============== */
+.fa.message-status[status="0"]					{color:#c8e2f5;padding-right:8px;} /* Создано */
+.fa.message-status[status="1"]					{color:#acf075;padding-right:8px;} /* Отправлено */
+.fa.message-status[status="100"]				{color:#E0E0E0;padding-right:8px;} /* Закрыто */
+.fa.message-status[status="-1"]					{color:#FD4C4C;padding-right:8px;} /* Ошибка отправки */
+
+/* ============== стили для "message_table_view" ============== */
+.message-info-link {
+	/*white-space:normal;*/
+	cursor: pointer;
+}
+.message-info-link:hover {
+	text-decoration: underline;
+}

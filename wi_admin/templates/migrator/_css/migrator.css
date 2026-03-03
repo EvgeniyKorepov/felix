@@ -1,0 +1,43 @@
+/* ============== таблица стилей модуля "migrator" ============== */
+
+.fa.fa-stage-status-fail {
+	color: #DF1F16;
+	font-size: 2rem;
+	position: absolute;
+	margin-left: -25px;
+}
+
+.fa.fa-stage-status-ok {
+	color: #58ce47;
+	font-size: 2rem;
+	position: absolute;
+	margin-left: -25px;
+}
+
+.fa.fa-stage-progress {
+	color: #2C64E8;
+	font-size: 2rem;
+	position: absolute;
+	margin-left: -25px;
+}
+[info][name="status_info"] {
+	border: red solid 3px;
+	padding: 5px;
+	margin: 5px;
+}
+.number_in_circle {
+	border-radius: 50%;
+	width: 36px;
+	height: 36px;
+	padding: 3px;
+	background: #eeeeee;
+	border: 2px solid #3b6c96;
+	color: #515151;
+	text-align: center;
+	font-size: 2rem;
+	font-weight: bold;
+	position: absolute;
+	margin-left: -45px;
+	margin-top: -3px;
+}
+

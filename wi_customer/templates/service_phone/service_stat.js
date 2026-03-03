@@ -1,0 +1,1 @@
++function($){$('[name="service_stat_month"]').change(function(){$('[name="period_from"]').val($("option:selected",this).attr("period_from"));$('[name="period_to"]').val($("option:selected",this).attr("period_to"));$('[name="fm_service_stat"]').submit()})}(jQuery);

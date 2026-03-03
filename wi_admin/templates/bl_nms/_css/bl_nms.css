@@ -1,0 +1,286 @@
+/* ============== таблица стилей модуля "bl_nms" ============== */
+
+/* ============== цветовыделение статуса оборудования ============== */
+.fa.fa-device-state[state="1"]					{color:#acf075;padding-right:8px;} /* OK */
+.fa.fa-device-state[state="0"]					{color:#E0E0E0;padding-right:8px;} /* Неизвестно */
+.fa.fa-device-state[state="-1"]					{color:#FEDD7D;padding-right:8px;} /* Предупреждение */
+.fa.fa-device-state[state="-2"]					{color:#FF0000;padding-right:8px;} /* Авария */
+
+/* ============== список аварий ============== */
+.alert-state[state="1"] {
+	border-left: 3px solid #d8e6a9;
+}
+.alert-state[state="-1"] {
+	border-left: 3px solid #FFE189;
+}
+.alert-state[state="-2"] {
+	border-left: 3px solid #FF0000;
+}
+.alert-state[state="0"] .fa						{margin-right: 8px; color:#cccccc;} /* Неизвестно */
+.alert-state[state="-1"] .fa					{margin-right: 8px; color:#FFB300;} /* Предупреждение */
+.alert-state[state="-2"] .fa					{margin-right: 8px; color:#FF0000;} /* Авария */
+
+[name="alert_table"] a[edit_alert_info] {
+	display: block;
+	width: 24px;
+	float: right;
+	text-align: right;
+	color: #ccd6de;
+}
+[name="alert_table"] a[edit_alert_info]:hover {
+	color: #3a88ce;
+}
+/* ============== карточка оборудования ============== */
+
+[ctl="device_card_form"] [name="tab_interfaces"] table td {
+	text-align: center;
+}
+[ctl="device_card_form"] [name="tab_interfaces"] table tr td:first-child {
+	text-align: left;
+	white-space: nowrap;
+	padding-right: 20px;
+}
+[ctl="device_card_form"] [name="tab_interfaces"] table tr td:nth-child(2) {
+	text-align: left;
+	white-space: nowrap;
+}
+[ctl="device_card_form"] td.if-state {
+	padding: 5px;
+}
+[ctl="device_card_form"] td.if-state div{
+	padding: 3px 0 3px 0;
+}
+[ctl="device_card_form"] td div.if-state-on {
+	text-align: center;
+	background-color: #ABF496;
+}
+[ctl="device_card_form"] td div.if-state-admin-off {
+	text-align: center;
+	background-color: #FFA26B;
+}
+[ctl="device_card_form"] td div.if-state-off {
+	text-align: center;
+	background-color: #ccc;
+}
+[ctl="device_card_form"] td.if-state-on div {
+	text-align: center;
+	background-color: #ABF496;
+}
+[ctl="device_card_form"] td div.if-state-admin-off div {
+	text-align: center;
+	background-color: #FFA26B;
+}
+[ctl="device_card_form"] [name="vlan_to_remove"] input[type="checkbox"] {
+	margin-right:5px;
+}
+[ctl="device_card_form"] [name="vlan_to_remove"] label {
+	margin-right:15px;
+}
+
+[ctl="device_card_form"] a[edit_port] .fa {
+	color: #ccd6de;
+}
+[ctl="device_card_form"] a[edit_port] {
+	display:block;
+	width: 24px;
+	float: right;
+	text-align:right;
+}
+[ctl="device_card_form"] a[edit_port]:hover .fa {
+	color: #3a88ce;
+}
+
+/* ============== карточка порта оборудования ============== */
+
+.fa.fa-device-port-status[status="0"]					{display:none;} /* UNKNOWN */
+.fa.fa-device-port-status[status="1"]					{color:#acf075;padding-right:8px;} /* UP */
+.fa.fa-device-port-status[status="2"]					{color:#E0E0E0;padding-right:8px;} /* DOWN */
+
+[name="fdb_table"] tr td {
+	text-align:center;
+}
+.cable-diag-result table {
+	border: 1px solid #ddd;
+	width: 100%;
+  	max-width: 100%;
+  	margin-bottom: 20px;
+	background-color: transparent;
+	border-collapse: collapse;
+	-webkit-box-sizing: border-box;
+  	-moz-box-sizing: border-box;
+  	box-sizing: border-box;
+}
+
+.cable-diag-result table thead tr td {
+	background-color: #f8f8f8 !important;
+  	font-style: italic;
+  	border-bottom: 2px solid #ddd;
+}
+
+.cable-diag-result table tr td {
+	border: 1px solid #ddd;
+	padding: 8px;
+  	line-height: 1.42857143;
+  	vertical-align: top;
+}
+
+.cable-diag-top-line {
+	font-size:13px;
+	border-bottom:1px solid #d7d7d7;
+	color: #b0b0b0;
+	margin: 20px 0 10px 0;
+}
+
+.cable-diag-spinner {
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	color: #54aa54;
+	margin-bottom: 50px;
+}
+
+/* ============== карточка соединения ============== */
+[ctl="link_card_form"] .nav .open > a, [ctl="link_card_form"] .nav .open > a:hover, [ctl="link_card_form"] .nav .open > a:focus {
+    background-color: transparent;
+    border-color: transparent;
+	border-bottom: 1px;
+}
+
+[ctl="link_card_form"] .tab-pane {
+	height: 500px;
+}
+[ctl="link_card_form"] .tab-pane div.period {
+	float:right;
+	padding-right: 10px;
+}
+[ctl="link_card_form"] .tab-pane div.chart {
+	height: 100%;
+}
+
+/* ============== схема сети ============== */
+.map_page {
+	height: calc(100vh - 100px);
+}
+.map_page > svg {
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 0;
+	background-image: url("/templates/bl_nms/_css/grid2.png");
+}
+
+
+.map_page > svg[mode="add_device"] {
+	cursor: url("add_device.cur"), auto;
+}
+.map_page > svg[mode="add_link"] {
+	cursor: url("add_link.cur"), auto;
+}
+.map_page > svg g.device {
+}
+.map_page > svg g.device rect.device {
+	stroke-width: 1px;
+}
+.map_page > svg g.device[state="1"] rect.device {
+	/*fill: #bff7a6;*/
+	fill: url(#lg-device-state-ok);
+	stroke: #a5cca2;
+	ss: #97F554;
+}
+.map_page > svg g.device[state="0"] rect.device {
+	/*fill: #f1f1f1;*/
+	fill: url(#lg-device-state-none);
+	stroke: #AEAEAE;
+}
+.map_page > svg g.device[state="-1"] rect.device {
+	/*fill: #FEDD7D;*/
+	fill: url(#lg-device-state-warning);
+	stroke: #FFC315;
+}
+.map_page > svg g.device[state="-2"] rect.device {
+	/*fill: #FD5E66;*/
+	fill: url(#lg-device-state-error);
+	stroke: #F90000;
+}
+
+.map_page > svg g.device[matched] rect.device {
+    fill: #aee0ff;
+    stroke: #4cbbff;
+    stroke-width: 3px;
+}
+
+.map_page input[name="filter"][no_matches] {
+	background-color: #FFCECE;
+}
+
+
+.map_page > svg rect.device {
+
+}
+.map_page > svg text.device {
+    font-family  : Tahoma, sans-serif;
+	cursor: inherit;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+.map_page > svg line.link{
+    stroke: #aaa;
+    stroke-width: 2;
+}
+.map_page > svg g.link:hover line.link{
+    stroke: #A1E6FF;
+    stroke-width: 3;
+}
+.map_page > svg text.link{
+	font-size: 10px;
+	cursor: inherit;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+.map_page > svg rect.link{
+	fill: #f7f7f7;
+}
+
+
+/* ============== схема сети (дерево) ============== */
+
+/*.pon-device-tree span.fancytree-icon {
+    background-image: url("/templates/pon_manager/_css/icons.gif");
+}*/
+
+span.fancytree-custom-icon.fancytree-icon-network {
+	background-image: url("/templates/bl_nms/_css/icons.gif");
+	background-position: 0px -240px;
+	width: 24px;
+	height: 24px;
+}
+span.fancytree-custom-icon.fancytree-icon-network0 {
+	background-image: url("/templates/bl_nms/_css/icons.gif");
+	background-position: 0px -240px;
+	width: 24px;
+	height: 24px;
+}
+span.fancytree-custom-icon.fancytree-icon-network1 {
+	background-image: url("/templates/bl_nms/_css/icons.gif");
+	background-position: -24px -240px;
+	width: 24px;
+	height: 24px;
+}
+span.fancytree-custom-icon.fancytree-icon-network-1 {
+	background-image: url("/templates/bl_nms/_css/icons.gif");
+	background-position: -48px -240px;
+	width: 24px;
+	height: 24px;
+}
+span.fancytree-custom-icon.fancytree-icon-network-2 {
+	background-image: url("/templates/bl_nms/_css/icons.gif");
+	background-position: -72px -240px;
+	width: 24px;
+	height: 24px;
+}
+

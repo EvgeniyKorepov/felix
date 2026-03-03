@@ -1,0 +1,1 @@
++function($){$('[name="btn_customer_document_update"]').click(function(){$('[name="fm_settings_contract"] [name="action_id"]').val($(this).attr("document_update_action"));$('[name="fm_settings_contract"]').submit()})}(jQuery);

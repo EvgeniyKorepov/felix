@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.contact_number_comment_form=function(){var wnd=$(this);wnd.find('[name="btn_close"]').click(function(){wnd.wm("close",false)});wnd.find('[name="btn_ok"]').click(function(){var params=wnd.data("params");params.comment=wnd.find('[name="comment"]').val();wnd.wm("close")});wnd.find('[name="comment"]').focus()}}(jQuery);

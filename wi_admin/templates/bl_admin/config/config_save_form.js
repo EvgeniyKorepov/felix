@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.config_save_form=function(){var wnd=$(this);var fm=wnd.find('[name="fm_config"]');wnd.find('[name="btn_close"]').click(function(){wnd.wm("close")});wnd.find('[name="btn_save"]').click(function(){var res=$.exec({method:"bl_admin.config.config_save_form.set",form:fm}).data;if(res.errno==0){wnd.wm("close")}})}}(jQuery);

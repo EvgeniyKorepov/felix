@@ -1,0 +1,98 @@
+/* */
+
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?e0c7cn');
+  src:  url('fonts/icomoon.eot?e0c7cn#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?e0c7cn') format('truetype'),
+    url('fonts/icomoon.woff?e0c7cn') format('woff'),
+    url('fonts/icomoon.svg?e0c7cn#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-internet:before {
+  content: "\e900";
+}
+
+
+.service_inet.auth_settings .icon-internet {
+ 	color: #4aa0ff;
+ 	font-size: 100px;
+	position: absolute;
+	top: 60px;
+	left: 60px;
+}
+
+.service_inet.auth_settings .auth-info-block {
+	margin-top:20px;
+	margin-bottom:30px;
+	font-size: 1.2em;
+}
+
+.service_inet.auth_settings .auth-info-block table tr td:first-child{
+	text-align: right;
+	padding-right: 10px;
+}
+
+.service_inet.auth_settings .auth-info-block table tr td:last-child{
+	font-weight: bold;
+}
+
+.service_inet.auth_settings .auth-info-block .no_auth {
+	color: #ddd;
+	margin-right: 8px;
+	font-size: 0.8em;
+}
+
+.service_inet.auth_settings .auth-info-block .auth_ok {
+	color: #9DEC85;
+	margin-right: 8px;
+	font-size: 0.8em;
+	font-weight: bold;
+}
+
+.service_inet.auth_settings .auth-info-block .refresh_auth_status {
+	margin-left: 8px;
+	font-size: 0.8em;
+	font-weight: bold;
+}
+
+.service_inet.auth_settings .auth-warning {
+	font-size: 1.2em;
+}
+
+.service_inet.auth_settings .auth-warning .fa-exclamation-triangle {
+	color: red;
+	position: absolute;
+	left: -50px;
+	top: 10px;
+}
+@media (max-width: 47.9rem) {
+	.service_inet.auth_settings .icon-internet {
+		display: none;
+	}
+	.service_inet.auth_settings .auth-warning .fa-exclamation-triangle {
+		position: relative;
+		left: auto;
+		top: auto;
+	}
+}
+
+
+

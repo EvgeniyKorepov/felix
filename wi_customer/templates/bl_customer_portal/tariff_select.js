@@ -1,0 +1,1 @@
++function($){$("tr[tariff_id]").each(function(){$(this).click(function(){$('[name="fm_tariff_select"] [name="tariff_id"]').val($(this).attr("tariff_id"));$('[name="fm_tariff_select"]').submit()})})}(jQuery);

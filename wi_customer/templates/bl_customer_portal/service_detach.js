@@ -1,0 +1,1 @@
++function($){$('[name="btn_do_service_detach"]').click(function(){$('[name="fm_service_detach"] [name="method"]').val("detach");$('[name="fm_service_detach"]').submit()});$('[name="btn_cancel"]').click(function(){$('[name="fm_service_detach"] [name="method"]').val("cancel");$('[name="fm_service_detach"]').submit()})}(jQuery);

@@ -1,0 +1,112 @@
+
+/* ============== таблица стилей модуля "bl_inventory" ============== */
+
+.inv_movement_customer_good, .customer_search_result {background-color: #e4fad7;border: 1px solid #9cd497;}
+.inv_movement_customer_bad {background-color: #fcacac;border: 1px solid #e1583b;}
+
+/* === Список ТМЦ =================================================== */
+
+.table > tbody > tr > td.location_type_0 { /* Новое поступление */
+	border-left: 3px solid #B3F2FF;
+}
+.table > tbody > tr > td.location_type_1 { /* Склад */
+	border-left: 3px solid #AED7F2;
+}
+.table > tbody > tr > td.location_type_2 { /* Сотрудник */
+	border-left: 3px solid #6598F1;
+}
+.table > tbody > tr > td.location_type_3 { /* Ремонт */
+	border-left: 3px solid #FFA352;
+}
+.table > tbody > tr > td.location_type_11 { /* Точка монтажа оборудования */
+	border-left: 3px solid #BBE886;
+}
+.table > tbody > tr > td.location_type_12 { /* Абонент */
+	border-left: 3px solid #CA9AFF;
+}
+.table > tbody > tr > td.location_type_-1 { /* Списано */
+	border-left: 3px solid #FF2B2B;
+}
+
+/* === Форма добавления позиции ТМЦ =================================================== */
+.table-numbered {
+	counter-reset: row_number;
+}
+.table-numbered tbody tr {
+	counter-increment: row_number;
+}
+.table-numbered tbody tr td:first-child::before {
+	content: counter(row_number);
+	float: left;
+	margin-left: -28px;
+	margin-top: 4px;
+	/*background: #e7f7ff;
+	border-radius: 0.9em;*/
+	padding: 1px;
+	min-width: 1.5em;
+	display: inline-block;
+	text-align: center;
+	color: #b5babf;
+	font-size: 0.9em;
+	font-weight: bold;
+}
+.table-numbered-2 {
+	counter-reset: row_number;
+}
+.table-numbered-2 tbody tr {
+	counter-increment: row_number;
+}
+.table-numbered-2 tbody tr td:first-child::before {
+	content: counter(row_number);
+	float: left;
+	margin-left: -30px;
+	/*background: #e7f7ff;
+	border-radius: 0.9em;*/
+	padding: 1px;
+	min-width: 1.5em;
+	display: inline-block;
+	text-align: center;
+	color: #b5babf;
+	font-size: 0.9em;
+	font-weight: bold;
+}
+table[name="input_table"] a.gray-link {
+	float: right;
+	margin-top: -25px;
+	margin-right: -20px;
+}
+/* == Форма перемещения/поступления ТМЦ =========================================*/
+table[name="inv_movement_item_table"] tbody tr td:nth-child(3) {
+	white-space: nowrap;
+}
+
+/* === Отчет по остаткам ТМЦ =================================================== */
+.table-inv-report {
+	border: 1px solid #bac7da;
+}
+.table-inv-report > thead > tr > th, .table-inv-report > tbody > tr > th, .table-inv-report > tfoot > tr > th, .table-inv-report > thead > tr > td, .table-inv-report > tbody > tr > td, .table-inv-report > tfoot > tr > td {
+    border: 1px solid #bac7da;
+}
+.table-inv-report tr.group > td {
+	background-color: #e6f2f9;
+}
+
+.table-inv-report tr.group > td > .folder-icon {
+    background-image: url("../../common/lib/jquery.fancytree/icons.gif");
+    background-position: -0px -24px;
+    width: 24px;
+    height: 24px;
+	float: left;
+	position: absolute;
+	margin-top: -2px;
+}
+.table-inv-report tr.data > td:first-child {
+	padding-left: 45px;
+}
+.table-inv-report tr.group > td:first-child > b {
+	margin-left: 34px;
+}
+
+table.table-sortable.table-bordered.table-inv-report > thead > tr > td {
+    border-bottom: 2px solid #aec0db;
+}

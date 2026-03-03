@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.discount_basic_account_discount=function(){var div=$(this);var wnd=div.closest(".window");wnd.find('[name="account_discount_tablist"] [data-toggle="tab"]:eq(0)').tab("show")}}(jQuery);

@@ -1,0 +1,386 @@
+ 
+/* ============== кабельная муфта ============== */
+
+.window .node-changed-marker {
+	display:none;
+	color: red;
+}
+
+.window.changed > .modal-dialog .node-changed-marker {
+	display:inline;
+}
+
+.node_box_page {
+	min-height: calc(100vh - 300px);	
+	
+	-webkit-touch-callout: none; /* iOS Safari */
+	-webkit-user-select: none; /* Safari */
+	-khtml-user-select: none; /* Konqueror HTML */
+	-moz-user-select: none; /* Old versions of Firefox */
+	-ms-user-select: none; /* Internet Explorer/Edge */
+	user-select: none; /* Non-prefixed version, currently
+					supported by Chrome, Edge, Opera and Firefox */	
+}
+
+.node_box_page > .toolbox {
+	position: absolute;
+	top: -45px;
+	width: 100%;
+	text-align: right;
+	height: 25px;
+	pointer-events: none;
+}
+
+.node_box_page > .toolbox > span {
+	margin-right: 60px;
+	pointer-events: auto;
+}
+
+
+/* информация о муфте */
+ .svg_frame {
+	overflow-x: auto;
+}
+
+ .svg_frame > .node_box_info {
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	background-color: rgba(255,255,255,0.7);
+	border: 2px dashed #aaa;
+	padding: 10px 15px 15px 15px;
+	min-width: 350px;
+	min-height: 150px;
+	max-width: 19vw;
+	font-size: 14px;
+	transform-origin: left top;
+}
+
+ .svg_frame > .node_box_info > .node_box_edit_link {
+	position: absolute;
+	right: 7px;
+	font-size: 20px;
+	top: 5px;
+}
+ .svg_frame > .node_box_info > table {
+	-webkit-touch-callout: text; /* iOS Safari */
+	-webkit-user-select: text; /* Safari */
+	-khtml-user-select: text; /* Konqueror HTML */
+	-moz-user-select: text; /* Old versions of Firefox */
+	-ms-user-select: text; /* Internet Explorer/Edge */
+	user-select: text; /* Non-prefixed version, currently
+					supported by Chrome, Edge, Opera and Firefox */	
+}
+.svg_frame > .node_box_info .node_file_link a {
+	margin-right: 8px;
+	float: left;
+	padding-top: 2px;
+}
+.svg_frame > .node_box_info .node_file_link a i {
+	float: left;
+	margin-top: 2px;
+}
+.svg_frame > .node_box_info .node_file_link a span {
+	overflow-wrap: anywhere;
+}
+.svg_frame > .node_box_info p {
+	margin: 0 0 5px;	
+}
+
+ .svg_frame > .node_box_info > table tr td {
+	padding-top: 5px;
+	vertical-align: top;
+}
+ .svg_frame > .node_box_info > table tr td:first-child {
+	padding-right: 20px;
+	text-align: right;
+}
+ .svg_frame > .node_box_info > table tr td:last-child {
+	font-weight: bold
+}
+.svg_frame > .node_box_info td.node_file_info_cell p.node_file_link{
+	font-weight: normal;
+}
+
+ .svg_frame > svg {
+    display: inline-block;
+    top: 0;
+    left: 0;
+	background-image: url("/templates/bl_fiber/_css/grid2.png");
+}
+@media print {
+	 .svg_frame > svg {
+		background-image: none;
+	    position: absolute;
+/*		width:100%;
+		height: 100%;*/
+	}
+}
+
+ .svg_frame > svg > g.work_area rect.frame {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	stroke-dasharray: 5 2;
+	fill: none;
+}
+ .svg_frame > svg > g.work_area line.resize {
+	stroke: transparent;
+	stroke-width: 10px;
+	fill: none;
+}
+ .svg_frame > svg > g.work_area line.resize[resize="top"], .svg_frame > svg > g.work_area line.resize[resize="bottom"] {
+	cursor: n-resize;
+}
+ .svg_frame > svg > g.work_area line.resize[resize="left"], .svg_frame > svg > g.work_area line.resize[resize="right"] {
+	cursor: e-resize;
+}
+ .svg_frame > svg > g.work_area path.frame {
+	fill-opacity: 0.03;
+}
+@media print {
+	 .svg_frame > svg > g.work_area path.frame {
+		fill-opacity: 0;
+	}
+}
+
+ .svg_frame > svg > g.bind rect.bind {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	fill: #ffffff;
+}
+ .svg_frame > svg > g.bind > g.end_node {
+	cursor: pointer;
+	font-size: 14px;
+}
+ .svg_frame > svg > g.bind > g.end_node:hover .arrow {
+	fill: #0C71FF;
+}
+ .svg_frame > svg > g.bind > g.end_node .name {
+	font-size: 14px;
+}
+ .svg_frame > svg > g.bind > g.end_node .arrow {
+	font-size: 28px;
+	fill: #777;
+}
+ .svg_frame > svg > g.bind > g.end_node .descr {
+	font-size: 14px;
+}
+ .svg_frame > svg > rect.move_frame {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	stroke-dasharray: 5 2;
+	fill: none;
+}
+ .svg_frame > svg > rect.resize_frame {
+	stroke: #18A1F8;
+	stroke-width: 2px;
+	stroke-dasharray: 5 2;
+	fill: none;
+}
+ .svg_frame > svg > g.bind > g.module rect.module {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	pointer-events: none;
+}
+ .svg_frame > svg > g.bind > g.module text.color_name {
+	font-size: 12px;
+	font-weight: bold;
+	pointer-events: none;
+}
+ .svg_frame > svg > g.bind > g.fiber rect.fiber {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	fill: #ffffff;
+	pointer-events: none;
+}
+.svg_frame > svg > g.bind > g.fiber rect.fiber:hover {
+	fill: #dcedfd;
+}
+ .svg_frame > svg > g.bind > g.fiber rect.color {
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+}
+.node_box_page[mode="M_NEW_LINK"] > .svg_frame > svg > g.bind > g.fiber rect.color:hover, 
+.node_box_page[mode="M_DRAW_LINK"] > .svg_frame > svg > g.bind > g.fiber rect.color:hover{
+	cursor: pointer;
+}
+ .svg_frame > svg > g.bind > g.fiber text.color_name {
+	font-size: 12px;
+	pointer-events: none;
+}
+ .svg_frame > svg > g.bind > g.fiber circle.mark {
+	fill: #000000;
+	stroke: #ffffff;
+	stroke-width: 2px;
+	pointer-events: none;
+}
+.svg_frame > svg > g.bind > g.fiber > text.active {
+	fill: #66E100;
+	cursor: pointer;
+}
+.svg_frame > svg > g.bind > g.fiber > text.info {
+	fill: #006dcf;
+	cursor: pointer;
+	font-weight: bold;
+}
+.svg_frame > svg > g.bind > g.fiber > text.error {
+	fill: #CC0202;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+ .svg_frame > svg g.link path.link {
+    fill: none;
+    stroke-width: 4px;
+	pointer-events: none;
+}
+ .svg_frame > svg g.link path.link-bg {
+    stroke: #9c9c9c;
+    fill: none;
+    stroke-width: 6px;	
+}
+ .svg_frame > svg g.element rect.element {
+    fill: #ffffff;
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	cursor: default;
+}
+ .svg_frame > svg g.element g.port rect.port {
+    /*fill: #e8e8e8;*/
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	cursor: default;
+}
+ .svg_frame > svg g.element g.port text.port {
+	font-size: 12px;
+	pointer-events: none;
+}
+ .svg_frame > svg g.element g.name rect.name {
+    fill: #ffffff;
+	stroke: #8a8a8a;
+	stroke-width: 1px;
+	cursor: default;
+	pointer-events: none;
+}
+ .svg_frame > svg g.element g.name text.name {
+	pointer-events: none;
+	/*font-size: 12px;*/
+}
+.svg_frame > svg g.element g.device text.ip:hover {
+	fill: #0C71FF;
+	cursor: pointer;
+}
+.svg_frame > svg g.element g.device circle.state {
+	fill: transparent;
+}
+.svg_frame > svg g.element g.device circle.state[state="1"] {
+	fill: #63d802;
+}
+.svg_frame > svg g.element g.device circle.state[state="0"] {
+	fill: #cccccc;
+}
+.svg_frame > svg g.element g.device circle.state[state="-1"] {
+	fill: #E5D81F;
+}
+.svg_frame > svg g.element g.device circle.state[state="-2"] {
+	fill: #E82222;
+}
+
+ .svg_frame > svg g.label tspan {
+	cursor: pointer;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+ .svg_frame > svg g.label text {
+	font-size: 14px;
+	font-weight: normal;
+	cursor: pointer;
+}
+/* маркеры редактирования линии */
+ .svg_frame > svg g.link_selection rect.marker:first-child {
+	display: none;
+}
+ .svg_frame > svg g.link_selection rect.marker:last-child {
+	display: none;
+}
+ .svg_frame > svg g.link_selection rect.marker {
+	fill: #ffffff;
+	stroke: #000000;
+}
+ .svg_frame > svg g.link_selection circle.marker {
+	fill: #ffffff;
+	stroke: #000000;
+}
+ .svg_frame > svg g.link_selection rect.marker:hover {
+	fill: #009BFF;
+}
+ .svg_frame > svg g.link_selection circle.marker:hover {
+	fill: #009BFF;
+}
+
+/* палитра инструментов кабельной муфты */
+.node_box_page[mode="M_NEW_LINK"] [name="btn_new_link"], .node_box_page[mode="M_DRAW_LINK"] [name="btn_new_link"] {
+	background-color: #d8f9b7;
+}
+.node_box_page[mode="M_NEW_ELEMENT"] [name="btn_element"] button {
+	background-color: #d8f9b7;
+}
+.node_box_page[mode="M_DELETE"] [name="btn_delete"] {
+	background-color: #F59191;
+}
+.node_box_page[mode="M_NEW_LABEL"] [name="btn_label"] {
+	background-color: #d8f9b7;
+}
+.node_box_page[mode="M_NEW_LABEL"] > .svg_frame > svg {
+	cursor: text;
+}
+
+/* выделение элементов кабельной муфты */
+.node_box_page[mode="M_DELETE"] > .svg_frame > svg g.link path.link-bg:hover {
+    stroke: #000000;
+    stroke-width: 10px;
+}
+.node_box_page[mode="M_DELETE"] > .svg_frame > svg g.element rect.element:hover {
+    stroke: #000000;
+    stroke-width: 4px;
+}
+.node_box_page[mode="M_DELETE"] > .svg_frame > svg g.label text:hover {
+	fill: #ff0000;
+}
+/* изменяем стиль всплывающей подсказки */
+.tooltip {
+	opacity: 1;
+}
+.tooltip.right > .tooltip-arrow {
+	border-right-color: #208299;
+}
+.tooltip.left > .tooltip-arrow {
+	border-left-color: #208299;
+}
+.tooltip.top > .tooltip-arrow {
+	border-top-color: #208299;
+}
+.tooltip.bottom > .tooltip-arrow {
+	border-bottom-color: #208299;
+}
+.tooltip > .tooltip-inner {
+	background-color: #EAF9FF;
+	color: #333;
+	box-shadow: 0 0 8px rgba(0,0,0,0.40);
+	font-size: 14px;
+	text-align: left;
+	white-space: nowrap;
+	max-width: unset;
+	padding: 15px 20px;
+	border-radius: 5px;
+}
+.tooltip > .tooltip-inner > .tooltip-header {
+	font-weight: bold;
+}
+.tooltip.tooltip-hidden {
+	opacity: 0;
+	z-index: -1;
+	display: none;
+}

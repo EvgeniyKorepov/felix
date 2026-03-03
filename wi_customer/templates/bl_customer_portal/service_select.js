@@ -1,0 +1,1 @@
++function($){$('[name="btn_service_ctl"]').click(function(){$('[name="fm_service_select"] [name="action_id"]').val($(this).attr("action_id"));$('[name="fm_service_select"] [name="service_id"]').val($(this).attr("service_id"));$('[name="fm_service_select"] [name="account_service_id"]').val($(this).attr("account_service_id"));$('[name="fm_service_select"]').submit()})}(jQuery);

@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.service_drweb_service_params=function(){}}(jQuery);

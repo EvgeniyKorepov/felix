@@ -1,0 +1,1 @@
++function($){"use strict";$.ctl.order_duplicates_form=function(){var wnd=$(this);wnd.find('[name="order_table_view"][ctl]').bind_ctl();wnd.find('[name="btn_close"]').click(function(){wnd.wm("close",false)});wnd.find('[name="btn_ok"]').click(function(){wnd.wm("close",true)})}}(jQuery);

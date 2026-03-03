@@ -1,0 +1,25 @@
+
+/* ============== таблица стилей модуля "bl_customer_portal" ============== */
+
+/* ============== цветовыделение статуса доступа в ЛК ============== */
+select.account-active-0 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #cccccc !important;
+	border:1px solid #cccccc !important;
+}
+select.account-active-1 {
+	padding: 0px 12px;
+	box-shadow: 0 0 0 2px #bae88d !important;
+	border:1px solid #bae88d !important;
+}
+
+div[customer_document_type] {
+  padding-left: 30px;
+  background-color: #f1f1f1;
+  padding-right: 30px;
+  padding-bottom: 5px;
+  padding-top: 15px;
+  margin-top: -10px;
+  margin-right: -15px;
+  margin-left: -15px;
+}
